@@ -12,9 +12,9 @@
 
 Estudio **2.º de Desarrollo de Aplicaciones Multiplataforma en Cesur**. Me gusta imaginar cómo debería funcionar una aplicación y convertir esas ideas en proyectos con los que seguir aprendiendo.
 
-Busco **prácticas curriculares de 380 horas desde marzo de 2027**, con disponibilidad de mañanas. Prefiero el remoto desde Cáceres y también puedo hacerlas de forma presencial en la ciudad. Me interesan especialmente el **desarrollo backend, los datos y la IA aplicada**, y disfruto pensando en cómo se usa el software que construyo.
+Busco **prácticas curriculares del 3 de marzo al 4 de junio de 2027 (unas 380 horas)**, con disponibilidad de mañanas. Prefiero el remoto desde Cáceres y también puedo hacerlas de forma presencial en la ciudad. Me interesan especialmente el **desarrollo backend, los datos y la IA aplicada**, y disfruto pensando en cómo se usa el software que construyo.
 
-**Open to a 380-hour curricular internship starting in March 2027**. Available in the mornings for remote work from Cáceres, Spain, or on-site work in Cáceres. Interested in backend development, data and applied AI.
+**Open to a curricular internship from 3 March to 4 June 2027 (approximately 380 hours)**. Available in the mornings for remote work from Cáceres, Spain, or on-site work in Cáceres. Interested in backend development, data and applied AI.
 
 [LinkedIn](https://www.linkedin.com/in/hernan-sempertegui/)
 
